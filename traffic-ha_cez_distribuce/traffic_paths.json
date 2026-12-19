@@ -2,26 +2,26 @@
   {
     "path": "/Cmajda/ha_cez_distribuce",
     "title": "Overview",
-    "count": 85,
-    "uniques": 57
+    "count": 83,
+    "uniques": 55
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/wiki/User-Guide-CS",
     "title": "/wiki/User-Guide-CS",
-    "count": 30,
+    "count": 31,
     "uniques": 16
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/blob/main/docs/cs/user-guide.md",
     "title": "/blob/main/docs/cs/user-guide.md",
-    "count": 13,
+    "count": 12,
     "uniques": 7
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/issues",
     "title": "/issues",
-    "count": 11,
-    "uniques": 5
+    "count": 12,
+    "uniques": 6
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/issues/91",
@@ -38,6 +38,12 @@
   {
     "path": "/Cmajda/ha_cez_distribuce/pulls",
     "title": "/pulls",
+    "count": 5,
+    "uniques": 4
+  },
+  {
+    "path": "/Cmajda/ha_cez_distribuce/wiki",
+    "title": "/wiki",
     "count": 4,
     "uniques": 3
   },
@@ -48,15 +54,9 @@
     "uniques": 2
   },
   {
-    "path": "/Cmajda/ha_cez_distribuce/wiki",
-    "title": "/wiki",
-    "count": 3,
-    "uniques": 2
-  },
-  {
-    "path": "/Cmajda/ha_cez_distribuce/blob/v3.2.3/custom_components/cez_hdo/downloader.py",
-    "title": "/blob/v3.2.3/custom_components/cez_hdo/downloader.py",
+    "path": "/Cmajda/ha_cez_distribuce/issues/93",
+    "title": "/issues/93",
     "count": 2,
-    "uniques": 1
+    "uniques": 2
   }
 ]
