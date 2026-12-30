@@ -2,38 +2,38 @@
   {
     "path": "/Cmajda/ha_cez_distribuce",
     "title": "Overview",
-    "count": 91,
+    "count": 92,
     "uniques": 63
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/wiki/User-Guide-CS",
     "title": "/wiki/User-Guide-CS",
-    "count": 23,
-    "uniques": 11
+    "count": 24,
+    "uniques": 12
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/blob/main/docs/cs/user-guide.md",
     "title": "/blob/main/docs/cs/user-guide.md",
-    "count": 12,
-    "uniques": 8
+    "count": 10,
+    "uniques": 7
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/issues",
     "title": "/issues",
-    "count": 10,
-    "uniques": 7
+    "count": 9,
+    "uniques": 6
+  },
+  {
+    "path": "/Cmajda/ha_cez_distribuce/wiki",
+    "title": "/wiki",
+    "count": 8,
+    "uniques": 8
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/releases/tag/v3.3.1",
     "title": "/releases/tag/v3.3.1",
     "count": 8,
     "uniques": 7
-  },
-  {
-    "path": "/Cmajda/ha_cez_distribuce/wiki",
-    "title": "/wiki",
-    "count": 6,
-    "uniques": 6
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/pulls",
