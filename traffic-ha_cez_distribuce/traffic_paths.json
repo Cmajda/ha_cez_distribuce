@@ -2,14 +2,20 @@
   {
     "path": "/Cmajda/ha_cez_distribuce",
     "title": "Overview",
-    "count": 92,
-    "uniques": 63
+    "count": 97,
+    "uniques": 66
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/wiki/User-Guide-CS",
     "title": "/wiki/User-Guide-CS",
-    "count": 24,
-    "uniques": 12
+    "count": 25,
+    "uniques": 13
+  },
+  {
+    "path": "/Cmajda/ha_cez_distribuce/wiki",
+    "title": "/wiki",
+    "count": 12,
+    "uniques": 11
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/blob/main/docs/cs/user-guide.md",
@@ -22,12 +28,6 @@
     "title": "/issues",
     "count": 9,
     "uniques": 6
-  },
-  {
-    "path": "/Cmajda/ha_cez_distribuce/wiki",
-    "title": "/wiki",
-    "count": 8,
-    "uniques": 8
   },
   {
     "path": "/Cmajda/ha_cez_distribuce/releases/tag/v3.3.1",
